@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>M12d4 | Video editing, filming and IT support</title>
+<meta name="description" content="M12d4: IT support, creative video editing, on-site filming and technical help. Request a custom quote.">
+<meta property="og:title" content="M12d4: Technology meets creativity">
+<meta property="og:description" content="IT solutions, creative video editing and technical support.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#08090d">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23141c33'/%3E%3Ctext x='16' y='21' font-size='13' text-anchor='middle' fill='white' font-family='sans-serif'%3EM12%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600&amp;display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#08090d;--panel:#12141b;--navy:#0d1326;--line:#ffffff1a;--text:#eef0f6;--mute:#a3a9bb;--blue:#6f9bff;--violet:#9a82f5}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{background:var(--bg);color:var(--text);font:16px/1.65 Sora,system-ui,sans-serif}
+a{color:var(--blue)}
+:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
+.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;z-index:9;background:var(--navy);padding:8px}
+header{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;padding:16px max(20px,calc(50% - 550px));background:#08090dcc;backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.logo{color:var(--text);font-weight:600;font-size:1.3rem;text-decoration:none}
+nav{display:flex;gap:22px;flex-wrap:wrap}nav a{color:var(--mute);text-decoration:none;font-size:.9rem}nav a:hover{color:var(--text)}
+#menu{display:none}
+section{padding:88px max(20px,calc(50% - 550px))}
+#services,#work,#contact{background:var(--navy)}
+h1{font-size:clamp(2.5rem,7vw,5rem);line-height:1.08;letter-spacing:-.03em;max-width:14ch}
+h2{font-size:clamp(1.6rem,3vw,2.2rem);margin-bottom:24px;line-height:1.2}
+h3{margin-bottom:12px;font-size:1.1rem}
+p{margin-bottom:14px;max-width:65ch}
+.hero>p{color:var(--mute);font-size:1.15rem;margin-top:22px}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.btn,#menu,.filters button{display:inline-block;border:1px solid transparent;border-radius:8px;padding:12px 22px;background:var(--blue);color:#07102a;font:600 .95rem Sora,system-ui,sans-serif;text-decoration:none;cursor:pointer}
+.ghost,#menu,.filters button{background:none;color:var(--text);border-color:var(--line)}
+.timeline{position:relative;display:grid;grid-template-columns:3fr 4fr 2fr;gap:4px;margin-top:64px;padding:12px;border:1px solid var(--line);border-radius:12px;background:var(--panel)}
+.timeline i{font-style:normal;font-size:.75rem;padding:8px;border-radius:5px;background:#6f9bff33;overflow:hidden}
+.timeline .t{background:#9a82f533}.timeline .p{border-left:3px solid var(--blue)}.timeline .t.p{border-color:var(--violet)}
+.timeline b{position:absolute;top:0;bottom:0;left:0;width:2px;background:#fff;animation:play 6s ease-out 1 forwards}
+@keyframes play{to{left:62%}}
+.split{display:grid;grid-template-columns:1fr 2fr;gap:40px;align-items:start}
+.motto{color:var(--violet);margin-top:24px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+article{background:#ffffff08;border:1px solid var(--line);border-radius:14px;padding:26px}
+article.hl{border-color:var(--violet)}
+ul{padding-left:18px;color:var(--mute)}.note{color:var(--violet);font-size:.9rem}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:20px}.filters button{padding:8px 14px}.filters button[aria-pressed=true]{border-color:var(--blue);color:var(--blue)}
+.media{aspect-ratio:16/9;width:100%;object-fit:cover;border-radius:8px;background:linear-gradient(135deg,#141c33,#1d1836);display:grid;place-items:center;color:var(--mute);margin-bottom:14px}
+.choices{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:10px;margin-top:20px}
+.choices a{padding:20px;border:1px solid var(--line);border-radius:10px;color:var(--text);text-decoration:none}.choices a:hover{border-color:var(--blue)}
+details{border-bottom:1px solid var(--line);padding:16px 0}summary{cursor:pointer;font-weight:600}details p{margin:10px 0 0;color:var(--mute)}
+form{display:grid;gap:16px}label{display:grid;gap:6px;font-size:.9rem}
+input,select,textarea{width:100%;font:inherit;color:var(--text);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:12px}
+.hp{display:none}
+footer{padding:32px 20px;text-align:center;color:var(--mute);border-top:1px solid var(--line)}
+@media(max-width:860px){.split{grid-template-columns:1fr;gap:8px}#menu{display:block;padding:8px 14px}nav{display:none;width:100%;flex-direction:column;gap:12px}nav.open{display:flex}section{padding-block:60px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.timeline b{animation:none;left:62%}}
+.send{display:flex;gap:10px;flex-wrap:wrap}
+#totop{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:8;border:0;border-radius:99px;padding:12px 20px;background:var(--blue);color:#07102a;font:600 .95rem Sora,system-ui,sans-serif;cursor:pointer;opacity:0;visibility:hidden;transform:translateY(12px);transition:.25s}
+#totop.show{opacity:1;visibility:visible;transform:none}
+@media(prefers-reduced-motion:reduce){#totop{transition:none}}
+dialog{margin:auto;width:min(360px,92vw);background:var(--panel);color:var(--text);border:1px solid var(--line);border-radius:14px;padding:24px}
+dialog::backdrop{background:#000a}
+dialog a,dialog button{display:block;width:100%;margin-top:8px;padding:12px;border:1px solid var(--line);border-radius:8px;background:none;color:var(--text);font:inherit;text-align:center;text-decoration:none;cursor:pointer}
+dialog [hidden]{display:none}
+#picked{margin-top:12px;font-size:.85rem;color:var(--mute)}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <a class="logo" href="#home">M12d4</a>
+  <button id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav" aria-label="Main">
+    <a href="#about">About</a><a href="#services">Services</a><a href="#portfolio">Portfolio</a><a href="#pricing">Pricing</a><a href="#work">Work with me</a><a href="#faq">FAQ</a><a href="#contact">Contact</a>
+  </nav>
+</header>
+<main id="main">
+<section id="home" class="hero">
+  <h1>Technology meets creativity.</h1>
+  <p>IT solutions, creative video editing and technical support. One place. Endless possibilities.</p>
+  <div class="actions"><a class="btn" href="#contact" data-cat="Custom quotation">Request a quote</a><a class="btn ghost" href="#services">See services</a></div>
+  <div class="timeline" aria-hidden="true"><i class="v">cut</i><i class="v p">grade</i><i class="v">export</i><i class="t">diagnose</i><i class="t p">configure</i><i class="t">fix</i><b></b></div>
+</section>
+<section id="about" class="split">
+  <h2>About M12d4</h2>
+  <div><p>I’m interested in technology, computers, cybersecurity, software, hardware, troubleshooting and creative video editing.</p>
+  <p>I enjoy solving technical problems, learning new technologies and creating digital content.</p>
+  <p class="motto">Creative thinking. Technical knowledge. Digital solutions.</p></div>
+</section>
+<section id="services">
+  <h2>Services</h2>
+  <div class="grid">
+    <article><h3>Video editing</h3><ul><li>Cinematic and gaming edits</li><li>Social media and short-form videos</li><li>Car videos and custom edits</li><li>Editing footage you supply</li></ul></article>
+    <article class="hl"><h3>On-site video recording</h3><p>I travel to an agreed location and record original footage: cars, events, products, personal and creative projects.</p><p class="note">Priced higher than editing alone, because it includes travel, recording and extra work.</p></article>
+    <article><h3>IT support</h3><ul><li>Windows and Linux troubleshooting</li><li>Software problems and computer setup</li><li>Basic hardware troubleshooting</li><li>Technical advice and general IT help</li></ul></article>
+    <article><h3>IT questions</h3><p>Have a technical question? Ask it, with no need to order a paid service.</p><a href="#contact" data-cat="Technical question">Ask a question</a></article>
+  </div>
+</section>
+<section id="portfolio">
+  <h2>Portfolio</h2>
+  <div class="filters" id="filters"></div>
+  <div class="grid" id="projects"><noscript><p>Turn on JavaScript to see projects.</p></noscript></div>
+</section>
+<section id="pricing" class="split">
+  <h2>Pricing</h2>
+  <div><p>Every job gets a custom quote. Simple questions can be free.</p>
+  <p>The quote depends on project complexity, video length, editing time, recording requirements, travel distance and the technical work required.</p>
+  <a class="btn" href="#contact" data-cat="Custom quotation">Request a quote</a></div>
+</section>
+<section id="work">
+  <h2>Work with me</h2>
+  <p>Pick what you need and the form will be set up for it.</p>
+  <div class="choices">
+    <a href="#contact" data-cat="Video edit">Request a video edit</a>
+    <a href="#contact" data-cat="On-site filming">Request on-site filming</a>
+    <a href="#contact" data-cat="IT support">Ask for IT support</a>
+    <a href="#contact" data-cat="Technical question">Ask a technical question</a>
+    <a href="#contact" data-cat="Collaboration">Propose a collaboration</a>
+    <a href="#contact" data-cat="Custom quotation">Request a custom quote</a>
+  </div>
+</section>
+<section id="faq" class="split">
+  <h2>FAQ</h2>
+  <div>
+    <details><summary>How much does a project cost?</summary><p>It depends on the work involved. Send the details and you’ll get a custom quote.</p></details>
+    <details><summary>Can I send my own footage?</summary><p>Yes. Add a link to the files in the form.</p></details>
+    <details><summary>Can you film at my location?</summary><p>On-site recording is available at agreed locations. Include the place in your description so travel can be quoted.</p></details>
+    <details><summary>Do I have to pay to ask a question?</summary><p>Simple questions can be free. If something needs real technical work, you’ll get a quote first.</p></details>
+    <details><summary>Should I send passwords?</summary><p>No. Never put passwords or other secrets in the form.</p></details>
+  </div>
+</section>
+<section id="contact" class="split">
+  <div><h2>Contact</h2><p>Describe your project or question. Your details are used only to reply to you.</p><p>Email: <a href="mailto:testchleba@gmail.com">testchleba@gmail.com</a></p></div>
+  <form name="contact">
+    <label>Name or nickname<input name="name" required maxlength="80" autocomplete="nickname"></label>
+    <label>Email<input type="email" name="email" required maxlength="120" autocomplete="email"></label>
+    <label>Service category<select name="category" id="category" required><option value="">Choose one</option><option>Video edit</option><option>On-site filming</option><option>IT support</option><option>Technical question</option><option>Collaboration</option><option>Custom quotation</option></select></label>
+    <label>Project description<textarea name="description" rows="5" required minlength="10" maxlength="3000"></textarea></label>
+    <label>Budget (optional)<input name="budget" maxlength="60"></label>
+    <label>Video or file link (optional)<input type="url" name="link" maxlength="300" placeholder="https://"></label>
+    <button class="btn">Send message</button>
+    <p id="status" role="status"></p>
+  </form>
+</section>
+</main>
+<footer>M12d4. Technology meets creativity.</footer>
+<button type="button" id="totop" aria-label="Back to menu">↑ Menu</button>
+<dialog id="chooser" aria-labelledby="ctitle">
+  <h3 id="ctitle">Send with</h3>
+  <a id="gmail" target="_blank" rel="noopener">Gmail</a>
+  <a id="outlook" target="_blank" rel="noopener">Outlook</a>
+  <a id="yahoo" target="_blank" rel="noopener">Yahoo Mail</a>
+  <a id="applemail" target="_blank" rel="noopener">Apple Mail (iPhone, iPad, Mac)</a>
+  <a id="mailapp" target="_blank" rel="noopener">Mail app on this device</a>
+  <button type="button" id="share">More apps…</button>
+  <button type="button" id="copy">Copy text</button>
+  <p id="picked" role="status"></p>
+  <form method="dialog"><button>Close</button></form>
+</dialog>
+<script>
+// Edit this list to update your portfolio. Put your files in the media/ folder.
+// type: "Video edits" | "Cinematic" | "IT projects" | "Experiments" | "Creative"
+// Optional: video: "media/clip.mp4"  image: "media/shot.jpg"  link: "https://..."
+const PROJECTS = [
+  { title: "Video edit placeholder", type: "Video edits", text: "Your first edit will appear here." },
+  { title: "Cinematic placeholder", type: "Cinematic", text: "Space for a cinematic project." },
+  { title: "IT project placeholder", type: "IT projects", text: "Space for an IT project." },
+  { title: "Experiment placeholder", type: "Experiments", text: "Space for a personal experiment." },
+  { title: "Creative work placeholder", type: "Creative", text: "Space for other creative work." }
+];
+const $ = s => document.querySelector(s);
+const el = (tag, props = {}) => Object.assign(document.createElement(tag), props);
+
+const menu = $('#menu'), nav = $('#nav');
+const setMenu = open => { nav.classList.toggle('open', open); menu.setAttribute('aria-expanded', open); };
+menu.onclick = () => setMenu(!nav.classList.contains('open'));
+nav.onclick = e => { if (e.target.tagName === 'A') setMenu(false); };
+
+document.querySelectorAll('[data-cat]').forEach(a => a.addEventListener('click', () => $('#category').value = a.dataset.cat));
+
+function show(type) {
+  $('#projects').replaceChildren(...PROJECTS.filter(p => type === 'All' || p.type === type).map(p => {
+    const card = el('article');
+    const media = p.video ? el('video', { src: p.video, controls: true, preload: 'metadata', poster: p.image || '' })
+      : p.image ? el('img', { src: p.image, alt: p.title, loading: 'lazy' })
+      : el('div', { textContent: 'Coming soon' });
+    media.className = 'media';
+    card.append(media, el('h3', { textContent: p.title }), el('p', { textContent: p.text }));
+    if (p.link) card.append(el('a', { href: p.link, textContent: 'View project', target: '_blank', rel: 'noopener' }));
+    return card;
+  }));
+  document.querySelectorAll('#filters button').forEach(b => b.setAttribute('aria-pressed', b.textContent === type));
+}
+['All', ...new Set(PROJECTS.map(p => p.type))].forEach(t => $('#filters').append(el('button', { type: 'button', textContent: t, onclick: () => show(t) })));
+show('All');
+
+const TO = 'testchleba@gmail.com';
+function message() {
+  const d = new FormData($('form[name=contact]'));
+  const subject = `M12d4 request: ${d.get('category')}`;
+  const body = [`Name: ${d.get('name')}`, `Email: ${d.get('email')}`, `Service: ${d.get('category')}`,
+    `Budget: ${d.get('budget') || 'not given'}`, `Link: ${d.get('link') || 'none'}`, '', 'Description:', d.get('description')].join('\n');
+  return { subject, body };
+}
+$('form[name=contact]').addEventListener('submit', e => {
+  e.preventDefault();
+  const { subject, body } = message(), q = encodeURIComponent;
+  const s = q(subject), t = q(body);
+  $('#gmail').href = `https://mail.google.com/mail/?view=cm&fs=1&to=${q(TO)}&su=${s}&body=${t}`;
+  $('#outlook').href = `https://outlook.live.com/mail/0/deeplink/compose?to=${q(TO)}&subject=${s}&body=${t}`;
+  $('#yahoo').href = `https://compose.mail.yahoo.com/?to=${q(TO)}&subject=${s}&body=${t}`;
+  $('#applemail').href = $('#mailapp').href = `mailto:${TO}?subject=${s}&body=${t}`;
+  $('#picked').textContent = '';
+  $('#chooser').showModal();
+});
+$('#chooser').addEventListener('click', e => {
+  if (e.target.closest('a')) $('#picked').textContent = 'Press Send in the app that opens. If nothing opens, pick another option or copy the text.';
+});
+$('#share').hidden = !navigator.share;
+$('#share').onclick = async () => {
+  const { subject, body } = message();
+  try { await navigator.share({ title: subject, text: `Send to: ${TO}\nSubject: ${subject}\n\n${body}` }); }
+  catch (err) { if (err.name !== 'AbortError') $('#picked').textContent = 'Sharing failed. Pick another option.'; }
+};
+$('#copy').onclick = async () => {
+  const { subject, body } = message();
+  try {
+    await navigator.clipboard.writeText(`To: ${TO}\nSubject: ${subject}\n\n${body}`);
+    $('#picked').textContent = `Copied. Paste it into an email to ${TO}.`;
+  } catch {
+    $('#picked').textContent = `Copying failed. Please email ${TO} directly.`;
+  }
+};
+
+const toTop = $('#totop');
+addEventListener('scroll', () => toTop.classList.toggle('show', scrollY > 300), { passive: true });
+toTop.onclick = () => {
+  setMenu(true);
+  scrollTo({ top: 0, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+};
+
+menu.onclick = () => {
+  const open = !nav.classList.contains('open');
+  setMenu(open);
+  if (open || !matchMedia('(max-width: 860px)').matches) {
+    scrollTo({ top: 0, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+  }
+};
+</script>
+</body>
+</html>
